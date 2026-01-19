@@ -1,0 +1,16 @@
+{
+  "constitution": {
+    "article_i": "Air-Gap Protocol - Zero network dependencies",
+    "article_ii": "Account Safety - No credentials in codebase",
+    "article_iii": "VIP Engine Integrity - ±0.00 confidence tolerance"
+  },
+  "forbidden_imports": [
+    "requests",
+    "urllib",
+    "httpx",
+    "aiohttp",
+    "socket"
+  ],
+  "confidence_tolerance": 0.00,
+  "required_tests": 345
+}
